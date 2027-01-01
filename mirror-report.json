@@ -1,0 +1,19 @@
+{
+  "source": "https://fabasket.com/",
+  "pages_requested": 54,
+  "pages_saved": 54,
+  "assets_saved": 349,
+  "files_failed": {
+    "https://fabasket.com/wp-content/uploads/2021/12/V.0-DIRECTORIO-DPTVO-2023.pdf": "curl: (22) The requested URL returned error: 404",
+    "https://fabasket.com/wp-content/uploads/2021/07/CIRCULAR-INFORMATIVA-PARA-LA-GRABACIOÌN.pdf": "curl: (22) The requested URL returned error: 404",
+    "https://fabasket.com/wp-content/uploads/2026/04/Normativa-Saque-Rapido-Competiciones-FEB-Temp.-25-26.pdf": "curl: (22) The requested URL returned error: 404",
+    "https://fabasket.com/wp-content/uploads/2025/04/Sorteo-CE-Clubes-Junior-Femenino-Huelva-2025-CON-RESULTADOS.pdf": "curl: (22) The requested URL returned error: 404",
+    "https://fabasket.com/wp-content/uploads/2025/06/Sorteo-CE-Clubes-Minibasket-Femenino-2025.pdf": "curl: (22) The requested URL returned error: 404",
+    "https://fabasket.com/wp-content/plugins/smart-logo-showcase-lite/css/owl.video.play.png": "curl: (22) The requested URL returned error: 404"
+  },
+  "full_sitemap": false,
+  "pdf_download": true,
+  "initial_repository_files": 277,
+  "initial_repository_pdfs": 164,
+  "note": "Las páginas y PDF principales están incluidos. Los recursos restantes conservan enlaces oficiales. El script mirror.py permite descargar manualmente las entradas históricas."
+}
