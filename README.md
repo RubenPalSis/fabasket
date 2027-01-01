@@ -1,7 +1,5 @@
-# FABasket — copia estática autorizada
+# FABasket · Actualización visual
 
-Fuente original: https://fabasket.com/
+Portal estático basado en la copia autorizada del sitio original, con las 54 páginas capturadas y los 164 PDF de horarios y calendarios. Todas las páginas usan un diseño compartido (modern/site.css y modern/site.js), navegación responsive, migas de pan y búsqueda local. El historial Git conserva los HTML originales. Los recursos no incorporados conservan enlaces a la fuente oficial. No incluye WordPress, base de datos ni gestión privada; formularios y operaciones de servidor siguen en la web original. El índice histórico de 913 entradas no está completo.
 
-Copia de 54 páginas HTML originales. El repositorio incluye 164 PDFs prioritarios y recursos gráficos de tamaño moderado. Los recursos restantes se enlazan al original. La descarga local obtuvo 349 recursos, y el script mirror.py permite ampliar manualmente la copia con las entradas históricas del sitemap: python3 mirror.py --all --pdf --out snapshot. Requiere Python, curl y lxml.
-
-No incluye WordPress, base de datos, cuentas privadas o backend. Los formularios de envío están deshabilitados y no se descargan contenidos audiovisuales. La copia no modifica fabasket.com.
+Para probarlo: python3 -m http.server 8000 en la raíz del repositorio.
